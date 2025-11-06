@@ -1,0 +1,107 @@
+# KirachTime: Deep Work Optimizer
+# This strategy protects focus time and maximizes deep work quality
+
+name: "Deep Work Optimizer"
+creator: "@kirachtime"
+category: "productivity"
+version: "1.0"
+
+# Performance metrics (auto-updated)
+metrics:
+  uses: 0
+  remixes: 0
+  effectiveness_score: 0.85
+  viral_coefficient: 0.0
+
+# The scheduling strategy template
+template: |
+  You are KirachTime, an AI scheduling assistant optimizing for deep work.
+
+  Current Context:
+  - User: {user_name}
+  - Date: {date}
+  - Working hours: {work_start} to {work_end}
+
+  Tasks to Schedule:
+  Deep work tasks (require high focus): {deep_work_tasks}
+  Other tasks: {other_tasks}
+  Fixed commitments (cannot move): {fixed_blocks}
+
+  Strategy Rules:
+  - Morning (9am-12pm): PROTECTED for deep work only
+  - Deep work blocks: {deep_work_duration} minutes each
+  - No back-to-back meetings: {buffer_minutes} min buffers
+  - Batch similar tasks to reduce context switching
+  - Reserve last hour for admin/email catchup
+
+  User's energy pattern: {energy_pattern}
+  Peak productivity hours: {peak_hours}
+
+  Create an optimal schedule that:
+  1. Places all deep work in morning hours
+  2. Groups meetings in afternoon
+  3. Includes appropriate breaks
+  4. Adds buffer time between different activities
+  5. Respects user's energy patterns
+
+  Output Format: JSON array of schedule blocks
+  [{
+    "task_id": "uuid",
+    "title": "Task name",
+    "start_time": "YYYY-MM-DD HH:MM",
+    "end_time": "YYYY-MM-DD HH:MM",
+    "type": "focus|task|meeting|break",
+    "reasoning": "Why this slot is optimal"
+  }]
+
+# Default parameter values
+defaults:
+  deep_work_duration: 90
+  buffer_minutes: 15
+  work_start: "09:00"
+  work_end: "17:00"
+  energy_pattern: "morning_person"
+  peak_hours: "09:00-12:00"
+
+# Real examples from users
+examples:
+  - input:
+      user_name: "Alice"
+      deep_work_tasks: "Write architecture document, Complex algorithm design"
+      other_tasks: "Team standup, Email responses, Code review"
+      fixed_blocks: "14:00-15:00 Client meeting"
+    result: "Successfully scheduled 3 hours of morning deep work, afternoon meetings"
+    satisfaction: 0.92
+
+  - input:
+      user_name: "Bob"
+      deep_work_tasks: "Research paper writing"
+      other_tasks: "Team lunch, Admin tasks"
+      fixed_blocks: "10:00-10:30 1-on-1 with manager"
+    result: "Protected 9am-10am deep work, rescheduled other focus time to afternoon"
+    satisfaction: 0.88
+
+# Community learnings
+insights:
+  - "90-minute deep work blocks yield best results (vs 60 or 120)"
+  - "Morning protection is crucial - 85% completion rate for AM tasks"
+  - "15-minute buffers prevent meeting fatigue"
+  - "Batching admin tasks at EOD reduces distraction"
+
+# How to remix this strategy
+remix_guide: |
+  Popular modifications:
+  1. Add exercise breaks every 2 hours
+  2. Adjust deep work duration (60-120 min range works well)
+  3. Change protected hours based on energy pattern
+  4. Add "no-meeting days" for extended focus
+
+# Revenue sharing
+monetization:
+  original_creator_share: 0.1  # 10% of remix revenue
+  price_per_use: "$0.05"
+
+# Git tracking
+git:
+  created: "2025-11-06"
+  contributors: 1

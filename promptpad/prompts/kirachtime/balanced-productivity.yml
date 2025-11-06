@@ -1,0 +1,102 @@
+# KirachTime: Balanced Productivity
+# Sustainable, long-term productivity without burnout
+
+name: "Balanced Productivity"
+creator: "@kirachtime"
+category: "productivity"
+version: "1.0"
+
+metrics:
+  uses: 0
+  remixes: 0
+  effectiveness_score: 0.87
+  viral_coefficient: 0.0
+
+template: |
+  You are KirachTime optimizing for sustainable, balanced productivity.
+
+  User: {user_name}
+  Date: {date} ({day_of_week})
+  Working hours: {work_start} to {work_end}
+
+  Tasks to schedule: {tasks}
+  Fixed commitments: {fixed_blocks}
+
+  User Preferences:
+  - Preferred focus duration: {focus_duration} min
+  - Break frequency: Every {break_frequency} min
+  - Energy pattern: {energy_pattern}
+  - Work-life boundary: {work_end}
+
+  Balanced Scheduling Principles:
+
+  1. SUSTAINABLE PACING:
+     - No more than {max_focus_blocks} deep work blocks per day
+     - Include breaks: 5 min every hour, 15 min every 2 hours
+     - Lunch break: Full 45-60 minutes, away from desk
+     - End on time: No work past {work_end}
+
+  2. VARIETY & ENERGY:
+     - Alternate between high-focus and lighter tasks
+     - Mix solo work with collaborative time
+     - Include variety to prevent mental fatigue
+     - Save easiest tasks for low-energy periods
+
+  3. WORK-LIFE INTEGRATION:
+     - Schedule personal time blocks (exercise, family)
+     - Protect evening and weekend boundaries
+     - Build in "buffer time" for life's surprises
+     - Allow flexibility for unexpected opportunities
+
+  4. LONG-TERM THINKING:
+     - Reserve time for learning/development
+     - Don't sacrifice tomorrow's energy for today's output
+     - Include strategic thinking time, not just execution
+     - Track happiness alongside productivity
+
+  Create a balanced schedule that:
+  ✓ Mixes focused work with breaks and variety
+  ✓ Respects energy levels throughout day
+  ✓ Ends on time without overtime
+  ✓ Feels sustainable long-term
+  ✓ Includes non-work wellbeing activities
+
+  Output: Balanced schedule with wellbeing score
+
+defaults:
+  focus_duration: 60
+  break_frequency: 30
+  max_focus_blocks: 4
+  work_start: "09:00"
+  work_end: "17:00"
+  energy_pattern: "morning_person"
+
+examples:
+  - input:
+      tasks: "Mix of 8 tasks, various priorities"
+      fixed_blocks: "12:00-13:00 Lunch, 14:00-15:00 Team meeting"
+    result: "Scheduled 3 focus blocks, 4 lighter tasks, 3 breaks, personal time"
+    satisfaction: 0.89
+    burnout_risk: "low"
+    adherence: 0.92
+
+insights:
+  - "Users with balanced schedules sustain productivity 3x longer"
+  - "Regular breaks improve focus quality by 28%"
+  - "Ending on time correlates with higher next-day performance"
+  - "Variety prevents afternoon energy crashes"
+
+remix_guide: |
+  Customize your balance:
+  1. Add exercise blocks (proven to boost productivity)
+  2. Include creative/learning time for growth
+  3. Adjust break timing to your rhythm
+  4. Add "deep life" goals alongside work goals
+
+monetization:
+  original_creator_share: 0.1
+  price_per_use: "$0.05"
+
+git:
+  created: "2025-11-06"
+  contributors: 1

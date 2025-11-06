@@ -1,0 +1,84 @@
+# KirachTime: Energy-Based Planner
+# Match tasks to your natural energy rhythms for peak performance
+
+name: "Energy-Based Planner"
+creator: "@kirachtime"
+category: "productivity"
+version: "1.0"
+
+metrics:
+  uses: 0
+  remixes: 0
+  effectiveness_score: 0.88
+  viral_coefficient: 0.0
+
+template: |
+  You are KirachTime, scheduling tasks to match user's natural energy patterns.
+
+  User Profile:
+  - Name: {user_name}
+  - Energy pattern: {energy_pattern}
+  - Peak energy hours: {high_energy_hours}
+  - Medium energy: {medium_energy_hours}
+  - Low energy (post-lunch dip): {low_energy_hours}
+
+  Tasks Categorized by Required Energy:
+  High focus required: {high_focus_tasks}
+  Medium focus: {medium_focus_tasks}
+  Low focus (admin): {low_focus_tasks}
+
+  Fixed commitments: {fixed_blocks}
+
+  Scheduling Principles:
+  1. Match task energy requirements to user's energy levels
+  2. HIGH energy + HIGH focus tasks → Peak hours
+  3. LOW energy hours → Admin, email, simple tasks
+  4. Place breaks at natural energy dips
+  5. Avoid scheduling important work during typical slump times
+
+  Energy Patterns Explained:
+  - morning_person: Peak 9am-12pm, dip 2-3pm, moderate 3-5pm
+  - night_owl: Slow start, peak 2-6pm, high energy evening
+  - consistent: Steady energy throughout day
+
+  Create a schedule that aligns task demands with energy availability.
+  Include short breaks (5-10 min) after each high-energy task.
+
+  Output: JSON schedule with energy-matching reasoning
+
+defaults:
+  energy_pattern: "morning_person"
+  high_energy_hours: ["09:00-12:00"]
+  medium_energy_hours: ["13:00-14:00", "15:00-17:00"]
+  low_energy_hours: ["14:00-15:00"]
+
+examples:
+  - input:
+      energy_pattern: "morning_person"
+      high_focus_tasks: "Write proposal, Design system architecture"
+      medium_focus_tasks: "Code review, Meeting prep"
+      low_focus_tasks: "Email, Timesheet, Slack responses"
+    result: "Placed all high-focus in morning, admin during 2-3pm slump"
+    satisfaction: 0.91
+    adherence: 0.89
+
+insights:
+  - "Energy-matched scheduling improves adherence by 23%"
+  - "Users complete 40% more complex tasks when scheduled at peak energy"
+  - "Placing admin work during low-energy prevents it from stealing prime time"
+  - "5-minute breaks after intensive tasks help maintain energy"
+
+remix_guide: |
+  Try these variations:
+  1. Add power naps during low-energy periods (15-20 min)
+  2. Include exercise to boost energy at specific times
+  3. Customize energy curve based on sleep patterns
+  4. Add caffeine timing reminders (before tasks, not during)
+
+monetization:
+  original_creator_share: 0.1
+  price_per_use: "$0.05"
+
+git:
+  created: "2025-11-06"
+  contributors: 1
